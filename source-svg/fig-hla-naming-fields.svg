@@ -1,256 +1,82 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <svg
-   version="1.1"
-   viewBox="0 0 960 300"
-   width="960"
-   height="300"
-   id="svg1"
-   sodipodi:docname="fig-hla-naming-fields.svg"
-   inkscape:version="1.4 (e7c3feb1, 2024-10-09)"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg">
-  <sodipodi:namedview
-     id="namedview23"
-     pagecolor="#ffffff"
-     bordercolor="#000000"
-     borderopacity="0.25"
-     inkscape:showpageshadow="2"
-     inkscape:pageopacity="0.0"
-     inkscape:pagecheckerboard="0"
-     inkscape:deskcolor="#d1d1d1"
-     inkscape:zoom="0.9183158"
-     inkscape:cx="386.03278"
-     inkscape:cy="225.95713"
-     inkscape:window-width="1512"
-     inkscape:window-height="838"
-     inkscape:window-x="0"
-     inkscape:window-y="33"
-     inkscape:window-maximized="0"
-     inkscape:current-layer="layer5" />
-  <defs
-     id="defs1">
-    <style
-       id="style1">
-      .name { font-family: Arial-BoldMT, Arial; font-weight: 700; font-size: 72px; }
-      .lbl { font-family: Arial-BoldMT, Arial; font-weight: 700; font-size: 22px; }
-      .desc { font-family: ArialMT, Arial; font-size: 18px; fill: #666; }
-      .sep-note { font-family: ArialMT, Arial; font-size: 16px; fill: #999; }
-      .prefix { fill: #4c86c5; }
-      .gene { fill: #2d6a4f; }
-      .f1 { fill: #e67e22; }
-      .f2 { fill: #c0392b; }
-      .sep { fill: #999; }
+  version="1.1"
+  viewBox="0 0 1031 298"
+  width="1031"
+  height="298"
+  id="svg1"
+  xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+  xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+  xmlns="http://www.w3.org/2000/svg"
+  xmlns:svg="http://www.w3.org/2000/svg" xmlns:c2pa="http://c2pa.org/manifest">
+
+  <defs>
+    <style>
+      /* The parts of an HLA allele name. Each part of the name sits over its own bracket; bold = what the part is called, grey = what it tells apart. */
+      /* Outlines are drawn with a slight wobble on purpose; fills sit a little off the line, as in the topic illustrations. */
+      .leader { fill: none; stroke: #000; stroke-width: 2px; stroke-dasharray: 3; }
+      .bracket { fill: none; stroke: #000; stroke-width: 2px; stroke-linecap: round; stroke-linejoin: round; }
+      .allele { font-family: Arial-BoldMT, Arial; font-weight: 700; font-size: 112px; fill: #212529; }
+      .label-md { font-family: Arial-BoldMT, Arial; font-weight: 700; font-size: 24px; fill: #212529; }
+      .label-sm { font-family: ArialMT, Arial; font-size: 20px; fill: #555; }
     </style>
   </defs>
-  <!-- Layer 1: Name + structural annotations (Prefix, Gene) -->
-  <g
-     inkscape:groupmode="layer"
-     id="layer1"
-     inkscape:label="layer1"
-     style="display:inline">
-    <!-- HLA name with color-coded segments -->
-    <text
-       class="name"
-       x="481.19669"
-       y="102.73682"
-       text-anchor="middle"
-       id="text7"><tspan
-         class="prefix"
-         id="tspan1">HLA</tspan><tspan
-         class="sep"
-         id="tspan2">-</tspan><tspan
-         class="gene"
-         id="tspan3">B</tspan><tspan
-         class="sep"
-         id="tspan4">*</tspan><tspan
-         class="f1"
-         id="tspan5">58</tspan><tspan
-         class="sep"
-         id="tspan6">:</tspan><tspan
-         class="f2"
-         id="tspan7">01</tspan></text>
-    <!-- Separator annotations -->
-    <line
-       stroke="#dddddd"
-       stroke-width="0.764906"
-       x1="426.39951"
-       y1="34.128937"
-       x2="607.7749"
-       y2="34.128937"
-       id="line10"
-       style="stroke:#999999;stroke-width:1.5;stroke-dasharray:none;stroke-opacity:1" />
-    <!-- Prefix annotation -->
-    <!-- Gene annotation -->
-    <text
-       class="desc"
-       x="501.87946"
-       y="20.355589"
-       text-anchor="middle"
-       id="text14-7"
-       style="font-size:18px;font-family:ArialMT, Arial;fill:#666666">Separators</text>
-    <path
-       style="fill:#d0c4b5;stroke:#999999;stroke-width:1.5;stroke-dasharray:none;stroke-opacity:1;paint-order:fill markers stroke"
-       d="M 425.99029,33.437975 V 46.123287"
-       id="path23" />
-    <path
-       style="fill:#d0c4b5;stroke:#999999;stroke-width:1.5;stroke-dasharray:none;stroke-opacity:1;paint-order:fill markers stroke"
-       d="M 500.28447,33.680912 V 46.366224"
-       id="path23-6" />
-    <path
-       style="fill:#d0c4b5;stroke:#999999;stroke-width:1.5;stroke-dasharray:none;stroke-opacity:1;paint-order:fill markers stroke"
-       d="M 606.88789,33.530199 V 46.215511"
-       id="path23-5" />
+
+  <g inkscape:groupmode="layer" id="layer1" inkscape:label="layer1" transform="translate(509.1,129.4)">
+    <text class="allele" y="0" text-anchor="middle"><tspan x="-386">HLA</tspan><tspan x="-252.3">-</tspan><tspan x="-193.2">B</tspan><tspan x="-130.9">*</tspan><tspan x="-46.8">58</tspan><tspan x="34.1">:</tspan><tspan x="115">01</tspan><tspan x="196">:</tspan><tspan x="276.9">01</tspan><tspan x="357.9">:</tspan><tspan x="438.8">01</tspan></text>
+    <path class="bracket" d="M-252.3,-96.2 C-248.2,-96.3 -236,-96.8 -227.8,-96.8 C-219.7,-96.8 -211.6,-96.2 -203.4,-96 C-195.3,-95.8 -187.2,-95.6 -179,-95.7 C-170.9,-95.8 -162.8,-96.3 -154.6,-96.4 C-146.5,-96.6 -138.4,-96.9 -130.2,-96.9 C-122.1,-96.8 -114,-96.4 -105.8,-96.2 C-97.7,-96.1 -89.6,-96 -81.4,-96 C-73.3,-95.9 -65.2,-95.5 -57,-95.6 C-48.9,-95.8 -40.7,-96.6 -32.6,-96.8 C-24.5,-97 -16.3,-97 -8.2,-96.8 C-0.1,-96.7 8.1,-96 16.2,-95.8 C24.3,-95.7 32.5,-96 40.6,-96 C48.7,-95.9 56.9,-95.5 65,-95.4 C73.1,-95.4 81.3,-95.6 89.4,-95.7 C97.5,-95.8 105.7,-96.1 113.8,-96.2 C121.9,-96.3 130.1,-96.5 138.2,-96.3 C146.4,-96.2 154.5,-95.2 162.6,-95.2 C170.8,-95.2 178.9,-96.1 187,-96.3 C195.2,-96.6 203.3,-96.5 211.4,-96.6 C219.6,-96.7 227.7,-96.8 235.8,-96.8 C244,-96.7 252.1,-96.3 260.2,-96.1 C268.4,-96 276.5,-96.1 284.6,-96.1 C292.8,-96.2 300.9,-96.3 309,-96.4 C317.2,-96.4 325.3,-96.3 333.5,-96.2 C341.6,-96.2 353.8,-96.2 357.9,-96.2"/>
+    <line class="bracket" x1="-252.3" y1="-96.2" x2="-252.3" y2="-88.2"/>
+    <line class="bracket" x1="-130.9" y1="-96.2" x2="-130.9" y2="-88.2"/>
+    <line class="bracket" x1="34.1" y1="-96.2" x2="34.1" y2="-88.2"/>
+    <line class="bracket" x1="196" y1="-96.2" x2="196" y2="-88.2"/>
+    <line class="bracket" x1="357.9" y1="-96.2" x2="357.9" y2="-88.2"/>
+    <text class="label-sm" x="52.8" y="-106.2" text-anchor="middle">Separators</text>
+    <path class="bracket" d="M-494.1,20 C-490.1,20 -478.1,20.1 -470.1,20.1 C-462.1,20.2 -454.1,20.3 -446,20.3 C-438,20.4 -430,20.6 -422,20.5 C-414,20.5 -406,20.3 -398,20.1 C-390,19.9 -382,19.1 -374,19.1 C-366,19.1 -358,20.3 -350,20.4 C-342,20.4 -334,19.4 -325.9,19.3 C-317.9,19.2 -309.9,19.8 -301.9,19.9 C-293.9,20 -281.9,20 -277.9,20"/>
+    <line class="bracket" x1="-494.1" y1="20" x2="-494.1" y2="12"/>
+    <line class="bracket" x1="-277.9" y1="20" x2="-277.9" y2="12"/>
+    <text class="label-md" x="-386" y="50" text-anchor="middle">Prefix</text>
+    <text class="label-sm" x="-386" y="76" text-anchor="middle">HLA system</text>
+    <path class="bracket" d="M-226.6,20 C-222.9,19.9 -211.7,19.3 -204.3,19.3 C-196.9,19.3 -189.4,19.9 -182,20 C-174.6,20.1 -163.4,20 -159.7,20"/>
+    <line class="bracket" x1="-226.6" y1="20" x2="-226.6" y2="12"/>
+    <line class="bracket" x1="-159.7" y1="20" x2="-159.7" y2="12"/>
+    <text class="label-md" x="-193.2" y="50" text-anchor="middle">Gene</text>
+    <text class="label-sm" x="-193.2" y="76" text-anchor="middle">B locus</text>
   </g>
-  <!-- Layer 2: Resolution annotations (Field 1, Field 2) -->
-  <g
-     inkscape:groupmode="layer"
-     id="layer2"
-     inkscape:label="layer2"
-     style="display:inline">
-    <!-- Field 1 annotation -->
-    <!-- Field 2 annotation -->
-    <!-- Low vs high resolution note -->
-    <line
-       stroke="#4c86c5"
-       stroke-width="1.5"
-       x1="311.19669"
-       y1="117.73682"
-       x2="181.19667"
-       y2="157.73683"
-       id="line11" />
-    <text
-       class="lbl prefix"
-       x="181.19667"
-       y="187.73683"
-       text-anchor="middle"
-       id="text11">Prefix</text>
-    <text
-       class="desc"
-       x="181.19667"
-       y="209.73683"
-       text-anchor="middle"
-       id="text12">HLA system</text>
+  <g inkscape:groupmode="layer" id="layer2" inkscape:label="layer2" transform="translate(509.1,129.4)">
+    <path class="bracket" d="M-102.1,20 C-98.4,19.9 -87.4,19.6 -80,19.6 C-72.6,19.6 -65.3,19.9 -57.9,20.1 C-50.5,20.3 -43.2,21 -35.8,21 C-28.4,21 -21,20.1 -13.7,20 C-6.3,19.8 4.8,20 8.5,20"/>
+    <line class="bracket" x1="-102.1" y1="20" x2="-102.1" y2="12"/>
+    <line class="bracket" x1="8.5" y1="20" x2="8.5" y2="12"/>
+    <text class="label-md" x="-46.8" y="50" text-anchor="middle">Field 1</text>
+    <text class="label-sm" x="-46.8" y="76" text-anchor="middle">Antigen group</text>
+    <text class="label-sm" x="-46.8" y="102" text-anchor="middle">(serologic)</text>
+    <path class="leader" d="M-46.8,114 C-46.8,117.3 -46.8,130.7 -46.8,134"/>
+    <text class="label-sm" x="-46.8" y="156" text-anchor="middle">Low resolution</text>
   </g>
-  <g
-     inkscape:groupmode="layer"
-     id="layer3"
-     inkscape:label="layer3"
-     style="display:inline">
-    <line
-       stroke="#2d6a4f"
-       stroke-width="1.5"
-       x1="431.19669"
-       y1="117.73682"
-       x2="371.19669"
-       y2="157.73683"
-       id="line12" />
-    <text
-       class="lbl gene"
-       x="371.19669"
-       y="187.73683"
-       text-anchor="middle"
-       id="text13">Gene</text>
-    <text
-       class="desc"
-       x="371.19669"
-       y="209.73683"
-       text-anchor="middle"
-       id="text14">B locus</text>
+  <g inkscape:groupmode="layer" id="layer3" inkscape:label="layer3" transform="translate(509.1,129.4)">
+    <path class="bracket" d="M59.7,20 C63.4,20.1 74.5,20.5 81.9,20.4 C89.2,20.3 96.6,19.4 104,19.3 C111.4,19.2 118.7,19.7 126.1,19.9 C133.5,20 140.8,20.3 148.2,20.3 C155.6,20.4 166.6,20.1 170.3,20"/>
+    <line class="bracket" x1="59.7" y1="20" x2="59.7" y2="12"/>
+    <line class="bracket" x1="170.3" y1="20" x2="170.3" y2="12"/>
+    <text class="label-md" x="115" y="50" text-anchor="middle">Field 2</text>
+    <text class="label-sm" x="115" y="76" text-anchor="middle">Specific protein</text>
+    <text class="label-sm" x="115" y="102" text-anchor="middle">(molecular)</text>
+    <path class="leader" d="M115,114 C115,117.3 115,130.7 115,134"/>
+    <text class="label-sm" x="115" y="156" text-anchor="middle">High resolution</text>
   </g>
-  <g
-     inkscape:groupmode="layer"
-     id="layer4"
-     inkscape:label="layer4"
-     style="display:inline">
-    <line
-       stroke="#e67e22"
-       stroke-width="1.5"
-       x1="541.19666"
-       y1="117.73682"
-       x2="591.19666"
-       y2="157.73683"
-       id="line14" />
-    <text
-       class="lbl f1"
-       x="591.19666"
-       y="187.73683"
-       text-anchor="middle"
-       id="text15">Field 1</text>
-    <text
-       class="desc"
-       x="591.19666"
-       y="209.73683"
-       text-anchor="middle"
-       id="text16">Antigen group</text>
-    <text
-       class="desc"
-       x="591.19666"
-       y="231.73683"
-       text-anchor="middle"
-       id="text17">(serologic)</text>
-    <text
-       class="desc"
-       x="591.19666"
-       y="274.73682"
-       text-anchor="middle"
-       id="text21">Low resolution</text>
-    <line
-       stroke="#e67e22"
-       stroke-width="1"
-       stroke-dasharray="4, 3"
-       x1="591.19666"
-       y1="240.73683"
-       x2="591.19666"
-       y2="258.73682"
-       id="line22" />
+  <g inkscape:groupmode="layer" id="layer4" inkscape:label="layer4" transform="translate(509.1,129.4)">
+    <path class="bracket" d="M221.6,20 C225.3,20 236.4,19.9 243.7,20 C251.1,20 258.5,20.2 265.9,20.2 C273.2,20.2 280.6,20.2 288,20.1 C295.3,19.9 302.7,19.5 310.1,19.5 C317.5,19.5 328.5,19.9 332.2,20"/>
+    <line class="bracket" x1="221.6" y1="20" x2="221.6" y2="12"/>
+    <line class="bracket" x1="332.2" y1="20" x2="332.2" y2="12"/>
+    <text class="label-md" x="276.9" y="50" text-anchor="middle">Field 3</text>
+    <text class="label-sm" x="276.9" y="76" text-anchor="middle">Coding DNA</text>
+    <text class="label-sm" x="276.9" y="102" text-anchor="middle">(synonymous)</text>
   </g>
-  <g
-     inkscape:groupmode="layer"
-     id="layer5"
-     inkscape:label="layer5"
-     style="display:inline">
-    <text
-       class="lbl f2"
-       x="771.19666"
-       y="187.73683"
-       text-anchor="middle"
-       id="text18">Field 2</text>
-    <text
-       class="desc"
-       x="771.19666"
-       y="209.73683"
-       text-anchor="middle"
-       id="text19">Specific protein</text>
-    <text
-       class="desc"
-       x="771.19666"
-       y="231.73683"
-       text-anchor="middle"
-       id="text20">(molecular)</text>
-    <text
-       class="desc"
-       x="771.19666"
-       y="274.73682"
-       text-anchor="middle"
-       id="text22">High resolution</text>
-    <line
-       stroke="#c0392b"
-       stroke-width="1"
-       stroke-dasharray="4, 3"
-       x1="771.19666"
-       y1="240.73683"
-       x2="771.19666"
-       y2="258.73682"
-       id="line23" />
-    <line
-       stroke="#c0392b"
-       stroke-width="1.5"
-       x1="651.19666"
-       y1="117.73682"
-       x2="771.19666"
-       y2="157.73683"
-       id="line17" />
+  <g inkscape:groupmode="layer" id="layer5" inkscape:label="layer5" transform="translate(509.1,129.4)">
+    <path class="bracket" d="M383.5,20 C387.2,20 398.3,20.3 405.6,20.3 C413,20.2 420.4,19.5 427.7,19.6 C435.1,19.7 442.5,20.9 449.9,20.9 C457.2,21 464.6,19.9 472,19.7 C479.3,19.6 490.4,20 494.1,20"/>
+    <line class="bracket" x1="383.5" y1="20" x2="383.5" y2="12"/>
+    <line class="bracket" x1="494.1" y1="20" x2="494.1" y2="12"/>
+    <text class="label-md" x="438.8" y="50" text-anchor="middle">Field 4</text>
+    <text class="label-sm" x="438.8" y="76" text-anchor="middle">Non-coding DNA</text>
+    <text class="label-sm" x="438.8" y="102" text-anchor="middle">(introns, UTRs)</text>
   </g>
-</svg>
+
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpmNmNhZjhlNi1hMmYwLTQ5NjEtYmI5NS1hNGFlZDA5MGU1YWIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaAuoIBXtWU+MfqIosdoWLXQAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplYjkzZWI4My01ZWI5LTRjNGQtOGEwYy02MzY2NWE3NjNiMDVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoxAVaaZG3U8dSG3KSApQ58wAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggTfirSSghPB67Tan7wO3dxbqSw2pMRyKJZiSA5ewilrKkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaPgMmsa4o2xp3A1Kg8URkNgAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIAuRc/HNzGr0SQaL7KlmeZjPhDrPL2r+uPNvd035keJoZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRxBZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmY2Y2FmOGU2LWEyZjAtNDk2MS1iYjk1LWE0YWVkMDkwZTVhYi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjRiYjVhYzhlLTE2MmItNGU3YS1hOTQyLWQwOGUwYjE5NzgxZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBN+KtJKCE8HrtNqfvA7d3FupLDakxHIolmJIDl7CKWsqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggD+ZOzGg4LCArfI9rt8RNnwv/cDqf7Hftf80PU8j11kCiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggvadSpHzQdGbfsKKjkiim0FMT2jboTVQ0qfz+4JB16Pl0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQDKFzbGkbRwomylewS+KJl5rBGz24f1Xyx0SMDrKGwWpBayy+UQtdfFdN3Kd/vXlRVkOI8avjW4jMFKASpMbZb0=</c2pa:manifest></metadata></svg>
